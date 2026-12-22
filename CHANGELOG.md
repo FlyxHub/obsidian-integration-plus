@@ -2,6 +2,12 @@
 
 All notable changes to Confluence Integration Plus are listed here. For the history of the plugin this one was forked from, see the [markdown-confluence changelog](https://github.com/markdown-confluence/markdown-confluence/blob/main/CHANGELOG.md).
 
+## 1.3.3 (unreleased)
+
+### Security
+
+- Development dependencies are updated to clear advisories in cross-spawn, minimatch, semver, and Vite. None of them are part of the plugin that Obsidian loads.
+
 ## 1.3.2 (2026-11-24)
 
 ### Fixed
